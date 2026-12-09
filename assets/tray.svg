@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- Menu bar icon: drawn black, used as a template image (macOS tints it). -->
+  <rect x="3.5" y="6.5" width="29" height="23" rx="6" fill="none" stroke="#000" stroke-width="2.8"/>
+  <g fill="#000" fill-opacity="0.6">
+    <circle cx="11" cy="12.5" r="1.5"/><circle cx="18" cy="12.5" r="1.5"/><circle cx="25" cy="12.5" r="1.5"/>
+    <circle cx="11" cy="18" r="1.5"/><circle cx="25" cy="18" r="1.5"/>
+    <circle cx="11" cy="23.5" r="1.5"/><circle cx="18" cy="23.5" r="1.5"/><circle cx="25" cy="23.5" r="1.5"/>
+  </g>
+  <circle cx="18" cy="18" r="3"/>
+</svg>
